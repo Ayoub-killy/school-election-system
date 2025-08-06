@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidate-Registration Page</title>
+    <link rel="stylesheet" href="registration.css">
+</head>
+<body>
+    <form action="">
+        <h1>Candidate Registration Form</h1>
+        <div class="container">
+                <div><label for="candidateName">Full Name:</label></div>
+                <div><input type="text" name="candidateName" placeholder="Enter three names" required></div>
+                <div><label for="Student Id">Student Identity Number:</label></div>
+                <div><input type="text" name="studentId" placeholder="Your Id number" required></div>
+                <div><label for="Class">Class/Form</label></div>
+                <div>
+                    <select name="class" required>
+                            <option value="">--Select Class--</option>
+                            <option value="Form I">Form I</option>
+                            <option value="Form II">Form II</option>
+                            <option value="Form III">Form III</option>
+                            <option value="Form IV">Form IV</option>
+                            <option value="Form V">Form V</option>
+                            <option value="Form VI">Form VI</option>
+                          </select>
+                </div>
+                <div><label for="position">Position Applying for:</label></div>
+                <div>
+                    <select name="position" required>
+                        <option value="">--Select Position--</option>
+                        <option value="Head Prefect">Head Prefect</option>
+                        <option value="Assistance Head Prefect">Assistance Head Prefect</option>
+                        <option value="Work Jumbe">Work Jumbe</option>
+                        <option value="Assistance Work Jumbe">Assistance Work Jumbe</option>
+                        <option value="none">Not Applying</option>
+                     </select>
+                </div>
+                <div><label for="photo">Upload Photo:</label></div>
+                <div><input type="file" name="photo" accept="image/*" required></div>
+                <div><button type="submit" name="register">Register!</button></div>
+        </div>
+    </form>
+</body>
+</html>
